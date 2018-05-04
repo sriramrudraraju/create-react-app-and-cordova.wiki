@@ -15,7 +15,7 @@
         - [Browser Build](#browser-build)
         - [Run in Browser](#run-in-browser)
     - [Other Platforms](#other-platforms)
-- [Debugging in Android](debugging-in-android)
+- [Debugging in Android](#debugging-in-android)
 - [Troubleshooting](#troubleshooting) 
     - [Adding Platforms](#adding-platforms)
     - [Running on Browser](#running-on-browser)
